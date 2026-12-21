@@ -1,3 +1,7 @@
+# Modified for Weather-Guided TimeMixer. Upstream: kwuking/TimeMixer and thuml/Time-Series-Library.
+# Added weather-conditioned scale weighting and residual calibration.
+# See THIRD_PARTY_NOTICES.md and LICENSE-Apache-2.0.txt in the repository root.
+
 import torch
 import torch.nn as nn
 import torch.nn.functional as F

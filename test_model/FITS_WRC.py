@@ -1,3 +1,7 @@
+# Modified for Weather-Guided TimeMixer. Upstream: VEWOXIC/FITS.
+# Added weather residual calibration to the forecasting interface.
+# See THIRD_PARTY_NOTICES.md and LICENSE-Apache-2.0.txt in the repository root.
+
 ###############################################
 # https://github.com/VEWOXIC/FITS
 ###############################################

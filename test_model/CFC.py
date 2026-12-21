@@ -1,3 +1,7 @@
+# Modified for Weather-Guided TimeMixer. Upstream: raminmh/CfC.
+# Adapted the recurrent model for multistep load prediction.
+# See THIRD_PARTY_NOTICES.md and LICENSE-Apache-2.0.txt in the repository root.
+
 import numpy as np
 import torch
 import torch.nn as nn
